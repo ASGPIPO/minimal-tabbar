@@ -1,0 +1,6 @@
+schema = 1
+id = "minimal-tabbar"
+name = "Minimal tabbar"
+version = "1.0.0"
+window = "window.luau"
+styles = ["tabbar.css"]
